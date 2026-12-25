@@ -4,7 +4,7 @@
 
 - Report (with CFO memo): [report.pdf](report.pdf)
 - One-page CFO memo: [cfo_memo.pdf](cfo_memo.pdf)
-- Live dashboard: ADD_STREAMLIT_LINK_HERE
+- Live dashboard: https://zippto-night-owl-qpfotxjjft4jcfp7ujczuo.streamlit.app/
 - Answer table with queries: [answers.md](answers.md)
 
 ## Run it
